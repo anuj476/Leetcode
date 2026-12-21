@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/anuj476/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
 | [1872-stone-game-viii](https://github.com/anuj476/Leetcode/tree/master/1872-stone-game-viii) |
@@ -351,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/anuj476/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
