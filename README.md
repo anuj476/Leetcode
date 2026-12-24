@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/anuj476/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
 | [1872-stone-game-viii](https://github.com/anuj476/Leetcode/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/anuj476/Leetcode/tree/master/1927-sum-game) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/anuj476/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -370,4 +371,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
