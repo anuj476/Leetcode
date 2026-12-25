@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/anuj476/Leetcode/tree/master/0112-path-sum) |
 | [0672-bulb-switcher-ii](https://github.com/anuj476/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/anuj476/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/anuj476/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/anuj476/Leetcode/tree/master/0112-path-sum) |
 | [0672-bulb-switcher-ii](https://github.com/anuj476/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anuj476/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/anuj476/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -384,4 +386,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
+## Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/anuj476/Leetcode/tree/master/0112-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/anuj476/Leetcode/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
