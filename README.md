@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/anuj476/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/anuj476/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/anuj476/Leetcode/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/anuj476/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/anuj476/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Matrix
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/anuj476/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 ## Brainteaser
 |  |
