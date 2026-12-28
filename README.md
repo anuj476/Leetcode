@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/anuj476/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anuj476/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/anuj476/Leetcode/tree/master/0368-largest-divisible-subset) |
 | [0672-bulb-switcher-ii](https://github.com/anuj476/Leetcode/tree/master/0672-bulb-switcher-ii) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
 | [1872-stone-game-viii](https://github.com/anuj476/Leetcode/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/anuj476/Leetcode/tree/master/1927-sum-game) |
 ## Dynamic Programming
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
 | [1872-stone-game-viii](https://github.com/anuj476/Leetcode/tree/master/1872-stone-game-viii) |
 ## Prefix Sum
 |  |
@@ -412,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
 ## Tree
 |  |
@@ -425,4 +429,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/anuj476/Leetcode/tree/master/0191-number-of-1-bits) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anuj476/Leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
