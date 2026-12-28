@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/anuj476/Leetcode/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/anuj476/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/anuj476/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/anuj476/Leetcode/tree/master/0389-find-the-difference) |
@@ -417,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/anuj476/Leetcode/tree/master/0112-path-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/anuj476/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
