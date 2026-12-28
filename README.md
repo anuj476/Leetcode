@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/anuj476/Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/anuj476/Leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0231-power-of-two](https://github.com/anuj476/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anuj476/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/anuj476/Leetcode/tree/master/0319-bulb-switcher) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/anuj476/Leetcode/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/anuj476/Leetcode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/anuj476/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anuj476/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/anuj476/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/anuj476/Leetcode/tree/master/0389-find-the-difference) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/anuj476/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/anuj476/Leetcode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/anuj476/Leetcode/tree/master/0231-power-of-two) |
 ## Brainteaser
 |  |
 | ------- |
